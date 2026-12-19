@@ -1,0 +1,8 @@
+measure,womens_tights,mens_bib_shorts,mens_sports_shorts,notes
+profit_per_month_gbp_aug22_feb23,1606821,1404401,788270,"Average of 7 months; quantities kept as given (decimals not rounded)"
+growth_aug22_to_feb23_pct,-1.1,68.6,-8.8,"First month against last month"
+growth_sep22_to_feb23_pct,74.1,64.4,51.2,"Changing the start month by one changes the winner"
+growth_first3_vs_last3_avg_pct,42.3,66.1,46.6,"Aug-Oct average against Dec-Feb average"
+dec_to_feb_share_of_profit_pct,52.9,55.9,53.6,"Share of 7-month profit earned in Dec, Jan and Feb"
+rows_with_decimal_quantity,487,82,0,"Quantity is not a whole number"
+rows_total,487,365,567,"All rows in the sales file"

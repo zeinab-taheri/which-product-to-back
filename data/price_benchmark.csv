@@ -1,0 +1,9 @@
+measure,value,notes
+squiddle_mens_bib_shorts_price_gbp,89.99,From the sales file
+ebay_uk_listings_loaded,789,"eBay UK bib shorts, 15 Dec 2026"
+ebay_uk_listings_in_benchmark,265,"New men's bib shorts (in_benchmark = Yes)"
+ebay_uk_median_price_gbp,33.98,Median asking price of the 265
+squiddle_price_vs_median,2.65,89.99 / 33.98
+ebay_uk_premium_brand_listings,76,Premium brands within the 265
+ebay_uk_premium_brand_median_gbp,61.00,Median asking price of the 76
+squiddle_price_vs_premium_median,1.48,89.99 / 61.00
